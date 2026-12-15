@@ -1,0 +1,14 @@
+{
+  "label": "PunyaHusen",
+  "hostname": "PunyaHusen",
+  "tanggal": "2026-12-08 15:57:21",
+  "cpu": "AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD",
+  "core_fisik": 4,
+  "core_logis": 8,
+  "ram_gb": 15.3,
+  "os": "Windows 11",
+  "python": "3.13.16",
+  "cache": {
+    "cache": "isi manual (Windows: Task Manager > Performance > CPU)"
+  }
+}
